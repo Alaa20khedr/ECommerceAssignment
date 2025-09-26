@@ -1,0 +1,15 @@
+C:\Users\AFC\Desktop\AssignmentAPI\Company.Core\bin\Debug\net9.0\ECommerce.Data.deps.json
+C:\Users\AFC\Desktop\AssignmentAPI\Company.Core\bin\Debug\net9.0\ECommerce.Data.runtimeconfig.json
+C:\Users\AFC\Desktop\AssignmentAPI\Company.Core\bin\Debug\net9.0\ECommerce.Data.dll
+C:\Users\AFC\Desktop\AssignmentAPI\Company.Core\bin\Debug\net9.0\ECommerce.Data.pdb
+C:\Users\AFC\Desktop\AssignmentAPI\Company.Core\obj\Debug\net9.0\ECommerce.Data.csproj.AssemblyReference.cache
+C:\Users\AFC\Desktop\AssignmentAPI\Company.Core\obj\Debug\net9.0\ECommerce.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AFC\Desktop\AssignmentAPI\Company.Core\obj\Debug\net9.0\ECommerce.Data.AssemblyInfoInputs.cache
+C:\Users\AFC\Desktop\AssignmentAPI\Company.Core\obj\Debug\net9.0\ECommerce.Data.AssemblyInfo.cs
+C:\Users\AFC\Desktop\AssignmentAPI\Company.Core\obj\Debug\net9.0\ECommerce.Data.csproj.CoreCompileInputs.cache
+C:\Users\AFC\Desktop\AssignmentAPI\Company.Core\obj\Debug\net9.0\ECommerce.Data.sourcelink.json
+C:\Users\AFC\Desktop\AssignmentAPI\Company.Core\obj\Debug\net9.0\ECommerce.Data.dll
+C:\Users\AFC\Desktop\AssignmentAPI\Company.Core\obj\Debug\net9.0\refint\ECommerce.Data.dll
+C:\Users\AFC\Desktop\AssignmentAPI\Company.Core\obj\Debug\net9.0\ECommerce.Data.pdb
+C:\Users\AFC\Desktop\AssignmentAPI\Company.Core\obj\Debug\net9.0\ECommerce.Data.genruntimeconfig.cache
+C:\Users\AFC\Desktop\AssignmentAPI\Company.Core\obj\Debug\net9.0\ref\ECommerce.Data.dll
